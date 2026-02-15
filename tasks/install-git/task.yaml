@@ -1,0 +1,8 @@
+$schema: "https://aka.ms/devbox-customization-task.schema.json"
+name: "install-git"
+displayName: "Install Git"
+description: "Installs Git for Windows and ensures it is available on PATH."
+inputs: {}
+runs:
+  using: "powershell"
+  script: "install.ps1"

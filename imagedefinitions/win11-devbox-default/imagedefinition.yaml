@@ -1,0 +1,15 @@
+$schema: "https://aka.ms/devbox-imagedefinition.schema.json"
+name: "win11-devbox-default"
+description: "Baseline customizations for Customers Bank Dev Box (Azure CLI + baseline settings + Dev Drive + Git + VS Code)."
+tasks:
+  - name: "install-azure-cli"
+    path: "../../tasks/install-azure-cli"
+
+  - name: "configure-devbox-baseline"
+    path: "../../tasks/configure-devbox-baseline"
+
+  - name: "install-git"
+    path: "../../tasks/install-git"
+
+  - name: "install-vscode"
+    path: "../../tasks/install-vscode"

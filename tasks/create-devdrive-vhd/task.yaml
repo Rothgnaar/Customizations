@@ -1,0 +1,8 @@
+$schema: "https://aka.ms/devbox-customization-task.schema.json"
+name: "create-devdrive-vhd"
+displayName: "Create Dev Drive (VHD) as R:"
+description: "Creates (if missing) a VHD-backed Dev Drive mounted as R: using diskpart. Best-effort; safe to re-run."
+inputs: {}
+runs:
+  using: "powershell"
+  script: "install.ps1"

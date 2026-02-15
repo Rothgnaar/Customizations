@@ -1,0 +1,8 @@
+$schema: "https://aka.ms/devbox-customization-task.schema.json"
+name: "install-azure-cli"
+displayName: "Install Azure CLI"
+description: "Installs Azure CLI using winget (preferred) with MSI fallback if winget is unavailable."
+inputs: {}
+runs:
+  using: "powershell"
+  script: "install.ps1"

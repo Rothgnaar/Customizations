@@ -1,0 +1,8 @@
+$schema: "https://aka.ms/devbox-customization-task.schema.json"
+name: "configure-devdrive"
+displayName: "Configure Dev Drive"
+description: "Creates a Dev Drive folder on a dedicated volume if present; otherwise creates a ReFS volume on an available disk if possible."
+inputs: {}
+runs:
+  using: "powershell"
+  script: "configure.ps1"

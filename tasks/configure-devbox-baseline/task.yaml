@@ -1,0 +1,8 @@
+$schema: "https://aka.ms/devbox-customization-task.schema.json"
+name: "configure-devbox-baseline"
+displayName: "Configure Dev Box baseline"
+description: "Sets up folders and environment variables; applies a few developer-friendly Windows settings."
+inputs: {}
+runs:
+  using: "powershell"
+  script: "configure.ps1"

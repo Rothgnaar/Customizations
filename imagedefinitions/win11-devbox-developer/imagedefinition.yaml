@@ -1,0 +1,21 @@
+$schema: "https://aka.ms/devbox-imagedefinition.schema.json"
+name: "win11-devbox-developer"
+description: "Developer baseline (Git, VS Code, Dev Drive VHD mounted as R:)."
+tasks:
+  - name: "install-azure-cli"
+    path: "../../tasks/install-azure-cli"
+
+  - name: "configure-devbox-baseline"
+    path: "../../tasks/configure-devbox-baseline"
+
+  - name: "install-git"
+    path: "../../tasks/install-git"
+
+  - name: "install-vscode"
+    path: "../../tasks/install-vscode"
+
+  - name: "create-devdrive-vhd"
+    path: "../../tasks/create-devdrive-vhd"
+
+  - name: "configure-devdrive"
+    path: "../../tasks/configure-devdrive"
